@@ -40,6 +40,12 @@ Design from the player experience and authority model rather than from a catalog
 - Make server authority, client prediction, reconciliation, and late-join behavior deliberate when networking applies.
 - Give save data a versioned contract rather than serializing incidental runtime structure.
 
+### State and input in UE 5.9
+
+**Constructed cases.** A courier switches StateTree roots from delivery to return. In 5.9, global tasks and evaluators retain data across that switch. Keep the courier's identity, but check that the old destination is cleared by the owner of the route. Compare an ordinary transition with a forced one while the destination is unavailable. A forced transition skips entry conditions, so reserve it for a caller that can establish the required state. When a state stalls, check which tasks contribute to completion before changing its timing.
+
+For a modal inventory using Common UI and Enhanced Input (Beta routing changes), decide which actions remain live behind the menu. An activatable widget can change active input modes. Open a nested dialog, dismiss it with a controller and close the inventory. Verify focus returns one layer at a time and the dismiss action never also activates the world. A nonmodal overlay may intentionally retain movement. Check for competing controller and widget policies before adding another input handler. [Epic's 5.9 framework changes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
+
 ### Identity readiness and storage conflict
 
 A save operation has two separate decisions: which user and state authority it addresses, and which storage capability can commit it. Keep gameplay-state ownership separate from local platform saves, per-user cloud-file transport, and server-authoritative state. Do not infer a universal cloud or conflict policy from a successful save call.

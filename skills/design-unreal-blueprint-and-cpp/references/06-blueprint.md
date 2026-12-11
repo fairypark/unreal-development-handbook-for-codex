@@ -43,11 +43,13 @@ Do not choose Blueprint by default when the work requires unsupported engine acc
 6. Validate runtime behavior, serialization, replication, and teardown as applicable.
 7. Profile before moving work to C++ for performance.
 
-### Scripted graph edits in UE 5.9 Preview
+### Scripted graph edits in UE 5.9
 
-Before applying a scripted Blueprint change to many assets, try the intended edit on one duplicate. Compile it, save, close the Editor and reopen the copy. Check the changed graph and confirm the source still has its original structure. Epic expanded Blueprint graph scripting in this Preview and reported a crash when Python replaces a Blueprint root component (UE-411502). A successful function-graph edit covers that operation only. Assess a root change separately if the design actually needs it. [Preview notes](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes?application_version=5.9) · [Preview 1 issues](https://forums.unrealengine.com/t/unreal-engine-5-9-megajam-preview/2852840/3)
+Before applying a scripted Blueprint change to many assets, try the intended edit on one duplicate. Compile, save and open both assets in a fresh process. Check the intended change and the protected original. A change to the component root also needs attachment and transform checks. Epic's UE-411502 crash report concerns [Preview 1](https://forums.unrealengine.com/t/unreal-engine-5-9-megajam-preview/2852840/3). Its status on the release build was not tested here.
 
-**Observed on Windows, 2026-11-14.** On UE 5.9.0 CL 60351404, a headless Editor running Python duplicated an Actor Blueprint, added one empty function graph to the copy, compiled and saved it. A fresh Editor process found the graph only in the copy and compiled it again. This verifies graph persistence through this Python entry point. In the later UE5_9 project run, the native MCP AddFunctionGraph, CompileBlueprint and SaveAsset tools edited a duplicate GameMode. A fresh process reopened both assets and found the function only in the duplicate. The project had editing toolsets enabled. Component-root replacement and function execution remain untested.
+**Release retest on Windows, 2026-12-12.** On CL 61469031, direct Python in an empty project added an empty function to a duplicate Actor Blueprint. It survived a fresh process and recompile. The source lacked the function. [Test boundaries and comparison](../../validate-unreal-production/references/13-production-pipeline.md#ue-59-release)
+
+**Preview observations on Windows, 2026-11-14.** On UE 5.9.0 CL 60351404, a headless Editor running Python duplicated an Actor Blueprint, added one empty function graph to the copy, compiled and saved it. A fresh Editor process found the graph only in the copy and compiled it again. This verifies graph persistence through this Python entry point. In the later UE5_9 project run, the native MCP AddFunctionGraph, CompileBlueprint and SaveAsset tools edited a duplicate GameMode. A fresh process reopened both assets and found the function only in the duplicate. The project had editing toolsets enabled. Component-root replacement and function execution remain untested.
 
 ## Validation checklist
 

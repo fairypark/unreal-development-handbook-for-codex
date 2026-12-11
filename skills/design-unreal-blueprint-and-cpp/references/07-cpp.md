@@ -37,6 +37,10 @@ Do not select C++ solely for prestige, theoretical performance, or to hide a con
 
 Define construction, registration, initialization, world availability, activation, teardown, hot reload, Live Coding expectations, module startup, and shutdown as applicable. Do not assume Editor-time and runtime lifecycles are interchangeable.
 
+### Prediction identity in UE 5.9
+
+**Constructed regression case.** One predicted action grants a speed effect and a stamina effect under the same prediction key. If only speed has arrived, a key-only lookup can incorrectly acknowledge stamina. UE 5.9 deprecates `FActiveGameplayEffectsContainer::HasReceivedEffectWithPredictedKey` in favor of `HasReceivedEffectOfClassWithPredictedKey`. Pass the expected effect class. Test the result after the first receipt and after both, in both arrival orders. Two instances of the same class sharing a key still require a separate identity decision if the game must distinguish them. [Epic's Gameplay upgrade note](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
+
 ## Validation checklist
 
 - Build the relevant targets and configurations.

@@ -32,9 +32,11 @@ Upstream feature maturity is a prioritization signal, not a project guarantee. A
 
 The UE 5.8 release is a useful example of why this distinction matters: Epic reports improvements to shader compilation, shader deduplication, and PSO pre-caching, while also changing the maturity of features such as MegaLights and Lumen Lite. Those engine improvements should lead to new cold-start, warm-start, shader hitch, fallback-rendering, and target-platform measurements—not to the assumption that every project inherits the same result.
 
-### Comparing Lumen World Cache in UE 5.9 Preview
+### Comparing Lumen World Cache in UE 5.9
 
-Epic documents World Cache as off by default and available with Lumen hardware ray tracing. It builds lighting data at runtime, which can change what a player sees when a surface first comes into view. If this path is a candidate for the target GPU, compare it with the default Surface Cache **within the same Preview build**. Keep the scene, route, camera, resolution, GPU and lighting fixed. Record first-entry and settled images and GPU frame times for each path. The existing 5.8 capture provides historical context. A cross-version comparison alone cannot isolate the cache's contribution. The [UE5_9 project run](13-production-pipeline.md#ue-59-megajam-preview) records a fixed-camera off/on/off comparison and the limits of drawing a performance conclusion from it. [Epic's Lumen World Cache documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-world-cache-in-unreal-engine?application_version=5.9)
+**Source inspection, CL 61469031.** In `Renderer/Private/Lumen/LumenWorldCache.cpp`, project shader support defaults off while the scalability permission defaults on. The active path also depends on platform support and hardware ray tracing. A quality setting alone can leave both captures on Surface Cache. Verify the active passes before comparing GPU times.
+
+Compare within one build that supports both paths. Hold the route, camera, resolution, GPU and lighting fixed. Record first entry from a cold start, movement and a settled view. Repeat the control to catch drift. The [Preview off/on/off measurement](13-production-pipeline.md#ue-59-megajam-preview) changed settings at a stationary camera in a loaded scene. It cannot answer how quickly lighting settles when a player enters a new space on the release build. Retain the established path if a cheaper frame loses the intended lighting cue.
 
 ## Target identity beyond platform name
 
