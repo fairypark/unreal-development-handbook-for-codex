@@ -35,6 +35,10 @@ Keep the durable rendering decision separate from the version-specific implement
 
 For example, the UE 5.8 status snapshot dated 2026-08-01 lists MegaLights as Production Ready, Lumen Lite as Beta, and Mesh Terrain as Experimental. These labels should trigger different adoption gates: a production-ready renderer still needs target-hardware profiling, a beta feature needs an explicit fallback, and an experimental feature should not become an irreplaceable pipeline dependency without a reversible prototype.
 
+**UE 5.9 migration example.** A route looks softer at Medium after the upgrade. For directional lights with virtual shadow maps, 5.9 defaults to Stochastic PCSS at Low and Medium. Check the effective shadow method and compare edge readability in motion at the same tier before retuning materials. For a scene that used legacy ray-traced ambient occlusion, translucency or skylight passes, first check which passes the build supports. Epic recommends migrating to Lumen-based paths and identifies temporary compatibility options. Keep the previous render path available until the replacement meets the target image and cost. [Epic's lighting and upgrade notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
+
+**Captured scenery.** Experimental Gaussian Splats can represent a distant facade. If players must enter it, compare a short approach and side view against the navigable geometry, check collision at the doorway and measure the target's rendering cost. Keep a conventional mesh fallback for failed viewpoints or interactions. [Epic's rendering overview](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
+
 ## Design considerations
 
 - Define focal hierarchy, exposure intent, material response, depth separation, atmosphere, motion, and representative viewing conditions.
@@ -49,6 +53,8 @@ For a vegetation defect, isolate source shape, saved normal response, front/back
 
 For layered ground, apply a layer's tint or other surface-specific correction before blending with an unrelated layer when that is the intended material model. A global green multiplier after a grass/dirt blend can also tint exposed dirt. Validate pure-layer regions and transition regions separately; the correct mixing model still depends on the art direction and renderer. Neither a particular two-sided-normal correction nor one transmission value is a universal vegetation recipe.
 
+**When movement becomes a requirement.** The [UE 5.8 meadow](../../analyze-unreal-development-cases/references/16-case-studies.md#case-recovering-a-meadow-through-source-capability-and-coupled-ground-cover) had a verified walking route and no wind test. A still image can reuse its surface comparison. A brief that needs grass to bend as a player passes introduces a different decision. Before adopting [5.9's experimental Dynamic Wind](https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available), check that one representative asset supports the required deformation. Compare a pass through the same patch with and without the force. Check recovery, roots, path visibility and GPU time. If the source cannot deform, reconsider the asset before tuning the simulation.
+
 ## Evidence strategy
 
 Compare fixed persistent viewpoints with equivalent FOV, exposure, aspect ratio, scalability, weather, streaming, and temporal settlement. Reject first-frame or unsettled temporal evidence when Lumen, virtual textures, particles, fog, or similar systems are still converging.
@@ -57,7 +63,7 @@ Use beauty evidence for final visual judgment and diagnostic passes for diagnosi
 
 When a capture path itself prevents comparable temporal history, distinguish capture failure from content failure. A replacement path needs a recorded reason, authority, preserved camera and render conditions, original frames, freshness and integrity checks, and measured settlement. Classify the alternative evidence honestly; a diagnostic health receipt from another camera cannot authenticate or approve the replacement images. A substitute is unavailable when the controlling project contract requires an evidence property it cannot provide. Detailed capture adapters and verification procedures belong in Editor Skills.
 
-UE 5.9 Preview can display a live AI-processed viewport. A preview that fills gaps in a tree line can help choose an art direction. To judge the built level, capture the same scene through the target game camera with AI processing off. Keep both frames labeled and record which path produced each. If the game frame is missing, the density decision is still open. For changes in indirect lighting, compare the [two Lumen cache paths](11-performance-scalability.md#comparing-lumen-world-cache-in-ue-59-preview). [Epic's Preview notes](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes?application_version=5.9)
+A generated variation in UE 5.9's experimental Unreal Canvas might fill a gap in a tree line. Label the source and variation. Decide whether the built scene needs more trees from the original target game camera. If that frame is missing, the density decision stays open. For changes in indirect lighting, compare the [two Lumen cache paths](11-performance-scalability.md#comparing-lumen-world-cache-in-ue-59). [Epic's Canvas description](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
 
 ## Validation checklist
 

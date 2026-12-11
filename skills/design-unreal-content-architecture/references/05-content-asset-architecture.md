@@ -125,6 +125,8 @@ Use explicit states so the presence of a candidate cannot be mistaken for readin
 - **Representative approved:** the candidate passes demand-specific visual and technical checks in a representative slice and may support the Visual Feasibility Slice.
 - **Production approved:** the selected family passes licensing, ownership, dependency, integration, performance, packaging, repeatability, and replacement checks for its declared scope and may be used in production dressing.
 
+**UE 5.9 example.** Epic's experimental Fab Agent API and MCP tools can take a search through download, including license acceptance for a free item. For a request to compare roof kits, stop at the candidate details. For an authorized acquisition, check the exact item, terms and destination, then test one roof against the required span and material budget in staging. An existing entitlement changes the acquisition step while the fit question stays open. [Epic's Fab Agent API and MCP notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes)
+
 New purchase, download, install, migration, plugin enablement, outsourcing commitment, or upload remains locked until the responsible person explicitly authorizes that action. Approval of the supply plan authorizes investigation and scheduled work only; it does not authorize an external transaction.
 
 ## Concept-to-Asset Readiness Contract

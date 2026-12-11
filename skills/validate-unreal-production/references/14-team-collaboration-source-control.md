@@ -33,6 +33,10 @@ Assign owners for systems, content families, generated outputs, configuration, v
 - Keep project-specific configuration, generated files, and caches under an intentional source-control policy.
 - Integrate frequently enough to expose dependency and ownership conflicts before final delivery.
 
+### Trying Lore in UE 5.9
+
+Epic's experimental Lore plugin connects the Editor to a local or self-hosted server. If the team needs in-Editor collaboration, trial a disposable branch or project before moving shared history. Have two contributors edit the same binary asset. Observe how ownership or conflicts surface, submit the accepted version, restore its predecessor in a clean workspace and reopen a dependent map. A team that cannot recover the working pair should keep its current provider. Include hosting, backups and access ownership in the comparison. Keep agent status queries separate from permission to submit changes. [Epic's 5.9 announcement](https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available)
+
 ## Review contract
 
 Provide intent, constraints, factual change scope, evidence, affected owners, migration notes, and known risks. Review responsibility, lifecycle, dependencies, failure paths, production impact, and validation—not just visible diff size or effort.
