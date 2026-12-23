@@ -130,6 +130,8 @@ fallback decision.
 6. Re-run the same workload and inspect visual, gameplay, and production regressions.
 7. Keep the change only when it improves the target without violating another required outcome.
 
+For intermittent spray or dense cover, separate capture from timing, vary run order and keep per-run spread alongside pooled frame percentiles. In [StormSea's foam trial](../../analyze-unreal-development-cases/references/stormsea.ko.md#cost), the difference between settings included projection and particle work. Isolating a single emitter would require a narrower comparison. A [streaming transition](../../design-unreal-worlds-and-levels/references/terrain-transitions.ko.md#portals) also needs first-entry evidence that a warm loop can hide.
+
 ## Content and world considerations
 
 Choose Landscape resolution, component layout, texture treatment, collision, procedural density, instancing, LOD or Nanite, HLOD, World Partition, and reserve content together. A larger world is not automatically a more detailed surface, and dense empty data can be as wasteful as visibly insufficient content.

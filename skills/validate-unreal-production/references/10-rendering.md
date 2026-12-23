@@ -59,6 +59,8 @@ For layered ground, apply a layer's tint or other surface-specific correction be
 
 Compare fixed persistent viewpoints with equivalent FOV, exposure, aspect ratio, scalability, weather, streaming, and temporal settlement. Reject first-frame or unsettled temporal evidence when Lumen, virtual textures, particles, fog, or similar systems are still converging.
 
+For moving water, match the wave clock and heading as well. [StormSea's surface comparison](../../analyze-unreal-development-cases/references/stormsea.ko.md#view) hid vessels and particles to isolate the material. Restore both for a separate run with the actual camera before judging recovery of sight after impact. Check [the contact line](../../design-unreal-worlds-and-levels/references/water-environments.ko.md#contact) against the rendered surface when local displacement matters.
+
 Use beauty evidence for final visual judgment and diagnostic passes for diagnosis. Object IDs, wireframes, bounds, or technical overlays cannot substitute for the final rendered result.
 
 When a capture path itself prevents comparable temporal history, distinguish capture failure from content failure. A replacement path needs a recorded reason, authority, preserved camera and render conditions, original frames, freshness and integrity checks, and measured settlement. Classify the alternative evidence honestly; a diagnostic health receipt from another camera cannot authenticate or approve the replacement images. A substitute is unavailable when the controlling project contract requires an evidence property it cannot provide. Detailed capture adapters and verification procedures belong in Editor Skills.

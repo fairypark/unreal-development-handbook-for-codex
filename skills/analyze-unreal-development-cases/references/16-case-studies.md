@@ -44,6 +44,23 @@ If evidence is missing, publish an investigation note or candidate case rather t
 9. **Recovery and follow-up** — rollback, repair, or future research.
 10. **Lessons** — cause-level rules, applicability, and non-applicability.
 
+## Learning from a level
+
+At the end of a level or a revealing failed trial, ask which choice would change next time. Reuse the brief and evidence already available. A sentence with a pointer may close a small repair. No additional approval, report or minimum case count is implied.
+
+| Existing material | What the next designer needs |
+| --- | --- |
+| Brief and baseline | Original player action, intended effect and success criterion. Mark reconstructed criteria and missing baselines. |
+| Alternatives | What was considered, why the choice fit then and what it cost. Separate later ideas from options actually tried. |
+| Implementation and observations | Revision, changed scope, conditions, source locator, measured result and failures. Preserve the failed attempt, repair, recheck and any regressions separately. |
+| Next decision | Transferable mechanism, competing explanation, change of context that breaks it, untested claims and cheapest counterexample. Point to the affected environment or domain section. |
+
+Use the [admission criteria](#admission-criteria) to choose a case or a pending investigation. If it changes guidance, link the scoped record here and from the relevant [Chapter 04 choice](../../design-unreal-worlds-and-levels/references/environment-design.ko.md), then link back from the record. When a later build contradicts a result, keep the tested conditions and revise the affected recommendation. A missing measurement stays open. See the [Korean example](../../design-unreal-worlds-and-levels/references/environment-design.ko.md#reuse).
+
+## StormSea
+
+The [UE5_9 case and evidence notes](stormsea.ko.md) trace a request for bigger waves through excessive steepness, hull response, local water effects and matched comparisons. See [scale and direction](stormsea.ko.md#scale), [surface agreement](stormsea.ko.md#contact), [foam and wakes](stormsea.ko.md#effects), [camera and light](stormsea.ko.md#view) or [frame cost](stormsea.ko.md#cost). The [rock passage](stormsea.ko.md#shore) belongs to WaterLab. The [lake, open sea, surfing and shore trials](stormsea.ko.md#transfer) are proposed transfers. No packaged or general hydrodynamic result is claimed.
+
 ## Candidate patterns requiring evidence
 
 Use retained cases alongside the decision contrasts at the start of each domain chapter. Before reading a case's decision, ask what matters, which alternative seems appropriate, and what evidence would change that choice. After reading, compare the reasoning rather than memorize the selected implementation. Change one important condition and explain whether the recommendation still applies.

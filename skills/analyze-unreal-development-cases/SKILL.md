@@ -17,6 +17,8 @@ Keep this reasoning in the existing brief or review record. Do not add a new gat
 
 Read [16-case-studies.md](references/16-case-studies.md) before admitting, structuring, or generalizing a case. Keep candidate cases explicitly pending when source evidence is incomplete.
 
+For a level retrospective, use [Learning from a level](references/16-case-studies.md#learning-from-a-level) to bring the lesson back to the [environment decision](../design-unreal-worlds-and-levels/references/environment-design.ko.md). For water, select the relevant observation in [StormSea and WaterLab](references/stormsea.ko.md). Distinguish the open sea from the rock passage, the tested revision from later changes, and the proposed transfer from a measured result.
+
 ## Prepare Korean user-review versions
 
 For every artifact the user must inspect, approve, or retain as a decision record, deliver a clearly paired Korean-language version as a separate artifact whenever the original is not Korean. Apply this to concept images, floor plans and layout drawings, annotated diagrams, specifications, checklists, review reports, handoff documents, and comparable records. Preserve both versions, use paired identifiers or filenames, and keep decision-bearing content equivalent.

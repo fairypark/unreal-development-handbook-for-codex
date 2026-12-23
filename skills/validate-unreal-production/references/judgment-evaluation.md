@@ -18,6 +18,12 @@ The public exercise contains fourteen constructed scenarios in seven pairs. They
 
 The pack is published alongside the handbook. It is not a held-out benchmark and must not be described as unseen evidence of learning. Review guidance belongs to the assessor; the exercise preparation script exports only questions and a neutral response instruction. Author genuinely new, private-to-the-assessor scenarios for a transfer study after the teaching material is fixed. Do not put private project information, credentials, or user transcripts in them.
 
+### Trying an environment change
+
+For a short public exercise outside the pack, begin with the [environment index](../../design-unreal-worlds-and-levels/references/environment-design.ko.md). A lakeside stair disappears in glare on the return walk. In the same bay, change the task to boarding a ferry that misses the step at low water. Which observation should come first in each situation? What evidence would make you change your mind?
+
+Look for an explanation of why changing reflection at a fixed view can isolate a visibility problem, while the ferry may need a comparison of hull, step and boarding condition at the same instant. A well-supported alternative is acceptable. Try a negative control such as renaming an indoor prop. Following every environment link would add no useful evidence there. Record the selected section, reason, rejected analogy and smallest test separately from automated link checks.
+
 ## Comparison procedure
 
 1. Freeze the candidate Handbook revision, the comparison revision, the question set, scoring dimensions, resource budget, model or participant configuration, and assessor instructions. Record other context differences.

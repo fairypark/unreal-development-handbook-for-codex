@@ -47,6 +47,7 @@ For a local change to an already accepted prototype, classify the request as `BO
 
 - Use gameplay architecture guidance for responsibility, state, input, persistence, networking, and system interaction.
 - Use world and level guidance for spatial experience, routes, terrain, streaming, environmental storytelling, and playable structure.
+  When terrain or water affects the player's options, follow the [environment decisions in Chapter 04](../design-unreal-worlds-and-levels/references/04-world-level-design.md#environment-decisions). For a past level outcome, follow [Chapter 16](../analyze-unreal-development-cases/references/16-case-studies.md#learning-from-a-level) back to the choice it informs.
 - Use content architecture guidance for concept-led asset demand, owned-library and sourcing plans, acquisition readiness, ownership, dependencies, reuse, migration, and asset lifecycle.
 - Use Blueprint and C++ guidance for implementation boundaries and maintainability.
 - Use automation and procedural guidance for repeatability, determinism, batch behavior, and PCG.

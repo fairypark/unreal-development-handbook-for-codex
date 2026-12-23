@@ -20,6 +20,19 @@ Design playable spaces whose spatial composition, traversal, terrain, content, a
 
 Build a place that works from movement and multiple viewpoints, not a hero-camera diorama. Turn subjective direction into observable spatial and visual targets before layout.
 
+## Environment decisions
+
+A lake might guide a walker by reflection or support a boat alongside a moving dock. The first choice depends on the return view. The second can fail with a beautiful reflection if the deck and the boarding test disagree. Start with the action, then select a [place or implementation concern](environment-design.ko.md) that could change the brief.
+
+| Decision | Relevant field guide |
+| --- | --- |
+| What moves the player, and what only signals movement? | [Lakes, rivers, seas, coasts, surfing and waterfalls](water-environments.ko.md) |
+| Where can the player see far enough to turn, climb or stop? | [Mountains, cliffs, canyons, deserts and dunes](terrain-relief.ko.md) |
+| Which cover must survive a change of season, load state or quality? | [Forests, grasslands and wetlands](living-landscapes.ko.md) |
+| Where do visibility, support and travel rules change relative to one another? | [Caves, underground worlds, entrances and terrain boundaries](terrain-transitions.ko.md) |
+
+Carry the alternative, the condition that changes it and a small counterexample into the current brief. For instance, [StormSea](../../analyze-unreal-development-cases/references/stormsea.ko.md#contact) reduced short-period roll on a long hull. The same delay could erase the rider's chance to catch a wave. Try one crest before extending the beach. Test at the stage that can answer the question, using the existing [scope](#when-to-use) and [terrain review](#terrain-representation-review-before-broad-terrain-mutation) where applicable. This adds no approval or artifact.
+
 ## Fun model and experience density
 
 The [sparse-world investigation](../../analyze-unreal-development-cases/references/16-case-studies.md#investigation-note-local-verification-without-a-convincing-whole-world) illustrates why these principles must change the next action. The rejected whole-world result was not rescued by existing local save and contact evidence; its proposed macro repair remained untested. Use the case to diagnose scale and priorities, not to copy a density value.
@@ -698,6 +711,8 @@ Likewise, after the concept, floor plan, translation, and applicable asset-plan 
 ### 9. Collision, polish, and release validation
 
 Collision is continuous whenever geometry or traversal changes; the final pass is an audit, not the first collision test. Verify walkable and blocked expectations, capsule and camera clearance, slopes, ledges, climb or jump affordances, physics interactions, navigation, water or terrain boundaries, audio occlusion, and the absence of invisible blockers that contradict player expectation.
+
+When a trial, repair or completed level changes the next design choice, [return its result and limits to that decision](../../analyze-unreal-development-cases/references/16-case-studies.md#learning-from-a-level). Failed and inconclusive tests can be useful here.
 
 Polish then combines visual detail, lighting, VFX, final audio, animation or interaction feedback, accessibility, performance and scalability, streaming, persistence, packaging, and cleanup. A polish pass may close a known issue, but it cannot convert an unvalidated layout into a validated level. Reopen the responsible gate when a polish change alters route, readability, collision, or performance assumptions.
 
