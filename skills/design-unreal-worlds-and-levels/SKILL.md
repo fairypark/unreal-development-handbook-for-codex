@@ -1,6 +1,6 @@
 ---
 name: design-unreal-worlds-and-levels
-description: Design, scope, or review Unreal worlds, levels, and environments through player experience, spatial composition, routes, terrain, streaming, environmental storytelling, gameplay space, concept-led asset demand and readiness, production constraints, and validation. Use for new maps, open worlds, environment plans, level-quality recovery, concept-to-production decisions, planning the assets needed before level dressing, or a declared BOUNDED_PROTO_EDIT on an accepted prototype. Do not use for an undeclared isolated Actor operation.
+description: Design, scope, or review Unreal worlds, levels, and environments through player experience, spatial composition, routes, terrain and environment transitions, water and buoyancy, streaming, environmental storytelling, gameplay space, concept-led asset demand and readiness, production constraints, and validation. Use for new maps, open worlds, environment plans, level-quality recovery, concept-to-production decisions, planning the assets needed before level dressing, or a declared BOUNDED_PROTO_EDIT on an accepted prototype. Do not use for an undeclared isolated Actor operation.
 ---
 
 # Design Unreal Worlds and Levels
@@ -12,6 +12,17 @@ Design a playable place rather than a camera-facing diorama. Convert the request
 Apply the [first Handbook principle](../reason-about-unreal-development/references/00-philosophy.md#learn-judgment-from-cases-first) before selecting implementation or adding procedure. Start with the relevant chapter's decision contrast and, when useful, a retained evidence-backed case. Focus on the player journey, spatial hierarchy, movement context, and experience density. Explain the mechanism that transfers, a context difference that could change the choice, and the smallest discriminating test.
 
 Keep this reasoning in the existing brief or review record. Do not add a new gate, mandatory literature search, or form to a routine task. Constructed teaching scenarios are not production evidence; existing source, safety, authorization, and promotion requirements remain in force. If a local repair cannot address the observed failure, reopen the diagnosis at the appropriate scale.
+
+## Select environment knowledge by the player's action
+
+When the setting or its implementation changes a decision, start with the [Chapter 04 environment choices](references/04-world-level-design.md#environment-decisions) and the [환경별 판단 찾기](references/environment-design.ko.md) index. Read the relevant section before committing to a representation. For a mixed route, add the crossing only if it changes the choice.
+
+- [Water](references/water-environments.ko.md) covers lakes, rivers, seas, coasts, surfing, waterfalls and surface contact. For wave scale, flotation, foam, spray, wakes, impact, camera or cost, compare the matching [StormSea observation](../analyze-unreal-development-cases/references/stormsea.ko.md). Use its WaterLab comparison for rocks.
+- [Relief](references/terrain-relief.ko.md) covers mountains, cliffs, canyons, deserts and dunes.
+- [Vegetation](references/living-landscapes.ko.md) covers forests, grasslands and wetlands.
+- [Transitions](references/terrain-transitions.ko.md) covers caves, underground worlds, surface connections and terrain boundaries.
+
+Use the existing brief to name the assumption that could fail and the representative stretch that would show it. Skip this lookup for incidental scenery. If the outcome changes future advice, [return that lesson to the relevant choice](../analyze-unreal-development-cases/references/16-case-studies.md#learning-from-a-level).
 
 ## Load the Handbook chapter
 

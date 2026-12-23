@@ -21,6 +21,7 @@ Keep this reasoning in the existing brief or review record. Do not add a new gat
 - Also read [13-production-pipeline.md](references/13-production-pipeline.md) for builds, cooking, packaging, deployment, distribution, or operational recovery.
 - Also read [14-team-collaboration-source-control.md](references/14-team-collaboration-source-control.md) for ownership, review, integration, handoff, asset conflicts, or source control.
 - For a study of how readers apply the handbook, use the [judgment exercises and assessment guide](references/judgment-evaluation.md) or its [Korean edition](references/judgment-evaluation.ko.md).
+- When the claim depends on terrain, water or a crossing, use the affected [environment section](../design-unreal-worlds-and-levels/references/environment-design.ko.md) for a discriminating route. The [StormSea comparison](../analyze-unreal-development-cases/references/stormsea.ko.md#cost) illustrates why a matched view, runtime contact and frame cost require different evidence.
 - For UE 5.9 adoption, use the [release review](references/13-production-pipeline.md#ue-59-release) or [Korean edition](references/ue-5-9-release.ko.md). Match the build, operation and target to the claim. Use the [Preview record](references/ue-5-9-preview.ko.md) for historical comparisons.
 
 ## Prepare Korean user-review versions

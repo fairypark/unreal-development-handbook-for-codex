@@ -295,6 +295,8 @@ Every non-trivial iteration should leave a short, comparable record:
 
 Require functional correctness, maintainability, production readiness, performance viability, edge-case behavior, persistence, recovery, acceptable warnings, saved state, experience evidence appropriate to the design, and truthful reporting of limitations. No collection of individually passing commands may substitute for the complete decision package.
 
+If a level result changes a future design choice, use [Chapter 16](../../analyze-unreal-development-cases/references/16-case-studies.md#learning-from-a-level) to retain the relevant evidence and its limits in the existing record. A failed contact test can inform a later design even when the current level remains incomplete.
+
 ## Common mistakes
 
 - Defining success after seeing the result.

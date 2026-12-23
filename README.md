@@ -14,6 +14,8 @@ The handbook preserves durable development principles with the supporting rule:
 
 ## Start here
 
+For a level request, start with [the action the environment must support](skills/design-unreal-worlds-and-levels/references/04-world-level-design.md#environment-decisions) and [환경별 판단 찾기](skills/design-unreal-worlds-and-levels/references/environment-design.ko.md). Follow only the relevant section and its evidence. A shore seen from a ridge and a shore used to land a boat call for different tests.
+
 For UE 5.9, start with the [release adoption review](skills/validate-unreal-production/references/13-production-pipeline.md#ue-59-release) or [한국어 정식판 검토](skills/validate-unreal-production/references/ue-5-9-release.ko.md). The same Blueprint test ran on two builds labeled 5.9.0. See what carried over, why the web build needs a separate check, and which [MegaJam Preview results](skills/validate-unreal-production/references/13-production-pipeline.md#ue-59-megajam-preview) still need a new run.
 
 The [PCG learning-fixture case](skills/analyze-unreal-development-cases/references/16-case-studies.md#case-an-inspectable-pcg-learning-fixture-is-not-a-production-starter)
@@ -105,6 +107,15 @@ The handbook progresses from durable reasoning, through game and world design, i
 | 04 | [World & Level Design](skills/design-unreal-worlds-and-levels/references/04-world-level-design.md) | Player experience, spatial composition, world structure, streaming, gameplay space, concept-led asset readiness, environmental storytelling, and production constraints. |
 | 05 | [Content & Asset Architecture](skills/design-unreal-content-architecture/references/05-content-asset-architecture.md) | Concept-to-asset demand and sourcing, acquisition readiness, asset organization, naming, ownership, dependencies, data assets, reuse, migration, and content lifecycle. |
 
+#### Chapter 04 field guides · 환경별 설계 지침
+
+| 환경과 행동 | 설계에서 먼저 가를 문제 |
+| --- | --- |
+| [호수·강·바다·해안·서핑·폭포](skills/design-unreal-worlds-and-levels/references/water-environments.ko.md) | 보이는 물결, 부력과 접촉, 실제 이동에 영향을 주는 흐름 |
+| [산악·절벽·협곡·사막·사구](skills/design-unreal-worlds-and-levels/references/terrain-relief.ko.md) | 높낮이와 가림이 길 선택과 회피에 남기는 시간 |
+| [숲·초지·습지](skills/design-unreal-worlds-and-levels/references/living-landscapes.ko.md) | 군락을 만든 조건과 지금 통행·은폐할 수 있는 범위 |
+| [동굴·지하 세계·지상 연결·지형 경계](skills/design-unreal-worlds-and-levels/references/terrain-transitions.ko.md) | 겹친 길, 노출 변화, 스트리밍과 이동 판정의 전환 |
+
 ### Part III — Implementation Technologies
 
 | No. | Chapter | Responsibility |
@@ -126,6 +137,8 @@ The handbook progresses from durable reasoning, through game and world design, i
 | 15 | [AI-Assisted Development](skills/guide-unreal-ai-development/references/15-ai-assisted-development.md) | Appropriate AI roles, context and constraint management, human oversight, evidence, validation, reproducibility, and failure containment. |
 
 ### Part V — Applied Reasoning
+
+[StormSea와 WaterLab](skills/analyze-unreal-development-cases/references/stormsea.ko.md)에서는 외해의 너울·선체·물 효과와 바위 사이 쇄파를 구분한다. [다음 레벨에 남길 판단](skills/design-unreal-worlds-and-levels/references/environment-design.ko.md#reuse)은 [Chapter 16](skills/analyze-unreal-development-cases/references/16-case-studies.md#learning-from-a-level)의 기존 사례 구조를 사용한다.
 
 Case-based reasoning is used throughout Parts I–IV. Chapter 16 retains the full cases, source limits, and cross-chapter transfer; it is not the only place where a reader practices judgment. The [sparse-world investigation](skills/analyze-unreal-development-cases/references/16-case-studies.md#investigation-note-local-verification-without-a-convincing-whole-world) records an observed failure and an untested recovery direction without presenting either as a universal density rule.
 

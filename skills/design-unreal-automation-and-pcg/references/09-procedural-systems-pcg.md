@@ -231,6 +231,8 @@ Build canopy, understory, shrubs, ground cover, deadfall, and contact debris as 
 
 ### Couple substrate and vegetation through shared spatial data
 
+Ask how quickly each input changes. In a [wetland](../../design-unreal-worlds-and-levels/references/living-landscapes.ko.md#wetlands), seasonal flooding may explain where reeds grow while today's water depth decides whether a crossing is open. Regenerating both on each wave can move established cover and invalidate a route. Check the same bank at two water levels and after a cell reload.
+
 When the intended environment requires visible continuity between ground cover and its substrate, give material coverage and placement a common, versioned spatial authority. A colony field can drive both placement probability and the grass-to-bare-ground blend through different response curves. Shared authority does not require identical masks or a plant at every green pixel. Intentional bare ground, shade, moisture, and authored exceptions remain part of the design.
 
 Record the coordinate frame, units, origin policy, extent, seed or immutable samples, field version, authored accents, consumer mappings, and regeneration dependencies. Route, water, and hardscape exclusions retain their own declared authority and precedence; a habitat field cannot override traversal clearance. Validate open intervals, colony edges, terrain contacts, and ordinary repetition alongside the focal view.
